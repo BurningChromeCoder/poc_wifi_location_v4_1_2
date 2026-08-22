@@ -1,0 +1,16 @@
+1 {'roads': 'synthetic', 'located': 0, 'lost': 50, 'stored': 0, 'loss_events': 0, 'recoveries': 0, 'cells': '6/6', 'trusted': 47}
+10 {'roads': 'synthetic', 'located': 1, 'lost': 49, 'stored': 0, 'loss_events': 0, 'recoveries': 1, 'cells': '10/11', 'trusted': 84}
+25 {'roads': 'synthetic', 'located': 23, 'lost': 27, 'stored': 0, 'loss_events': 1, 'recoveries': 24, 'cells': '28/33', 'trusted': 226}
+50 {'roads': 'synthetic', 'located': 46, 'lost': 4, 'stored': 8, 'loss_events': 14, 'recoveries': 60, 'cells': '67/75', 'trusted': 559}
+80 {'roads': 'synthetic', 'located': 50, 'lost': 0, 'stored': 16, 'loss_events': 22, 'recoveries': 72, 'cells': '92/105', 'trusted': 821}
+100 {'roads': 'synthetic', 'located': 50, 'lost': 0, 'stored': 9, 'loss_events': 23, 'recoveries': 73, 'cells': '97/106', 'trusted': 854}
+140 {'roads': 'synthetic', 'located': 50, 'lost': 0, 'stored': 8, 'loss_events': 25, 'recoveries': 75, 'cells': '103/112', 'trusted': 907}
+
+HTTP:
+{
+  "ok": true,
+  "devices": 70,
+  "road_source": "synthetic",
+  "cells": 6,
+  "lost_now": 50
+}

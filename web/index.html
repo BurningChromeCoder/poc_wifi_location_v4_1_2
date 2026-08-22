@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>POC WiFi Location v4.1</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>POC WiFi Location v4.1</h1>
+      <div class="sub">
+        20 mappers GPS + 50 consumers sin GPS + backend + celdas
+      </div>
+    </div>
+    <div class="controls">
+      <button onclick="control('pause')">Pausar</button>
+      <button onclick="control('resume')">Reanudar</button>
+      <button onclick="control('reset')">Reset</button>
+    </div>
+  </header>
+
+  <main>
+    <aside>
+      <section>
+        <h2>Estado</h2>
+        <div id="metrics" class="metrics"></div>
+      </section>
+
+      <section>
+        <h2>Capas</h2>
+        <label><input id="layerCells" type="checkbox" checked> Celdas</label>
+        <label><input id="layerMappers" type="checkbox" checked> Mappers</label>
+        <label><input id="layerConsumers" type="checkbox" checked> Consumers</label>
+        <label><input id="layerAPs" type="checkbox"> AP backend</label>
+        <label><input id="layerTrails" type="checkbox" checked> Recorridos / historial</label>
+        <label class="danger"><input id="debugTruth" type="checkbox"> Debug: posición real consumers</label>
+      </section>
+
+      <section>
+        <h2>Leyenda</h2>
+        <div><span class="dot mapper"></span> Mapper GPS</div>
+        <div><span class="dot consumer"></span> Consumer estimado</div>
+        <div><span class="dot stored"></span> Consumer usando mapa histórico</div>
+        <div><span class="dot lost"></span> Consumer sin posición</div>
+        <div><span class="dot ap-trusted"></span> AP trusted</div>
+        <div><span class="dot ap-candidate"></span> AP candidate</div>
+        <div><span class="dot ap-mobile"></span> AP mobile/rechazado</div>
+        <p class="note">
+          La posición real del consumer sólo aparece al activar Debug.
+          No participa en la inferencia.
+        </p>
+      </section>
+
+      <section>
+        <h2>Eventos backend</h2>
+        <div id="events" class="events"></div>
+      </section>
+    </aside>
+
+    <div id="map"></div>
+  </main>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
